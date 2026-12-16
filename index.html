@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kandrevo, gestión de cuentas Amazon</title>
+<meta name="claude:search" content="Sitio web de una consultora independiente que gestiona cuentas de vendedores en Amazon México, España y Estados Unidos. Presenta una auditoría de cuenta con cupos mensuales y una barra de disponibilidad, una llamada gratuita de 20 minutos, servicios, método de trabajo y preguntas frecuentes. Diseño azul noche con acento ámbar, al estilo de una landing page de servicios profesionales.">
+<meta name="description" content="Gestión de cuentas Amazon México, España y Estados Unidos para marcas de habla hispana: auditoría, listings, publicidad y cumplimiento, en español.">
+<meta property="og:title" content="Kandrevo, gestión de cuentas Amazon México, España y Estados Unidos">
+<meta property="og:description" content="Auditoría de cuenta, listings, Amazon Ads y cumplimiento, en español. Agenda una llamada gratis de 20 minutos.">
+<meta property="og:image" content="https://kandrevo.com/martin.jpg">
+<meta property="og:url" content="https://kandrevo.com/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f2a33a'/%3E%3Cpath d='M10 8v16M10 16.5 20 8M13.5 13.6 21 24' stroke='%230d1626' stroke-width='3.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--night:#0d1626;--night2:#16233a;--amber:#f2a33a;--amber-ink:#8a4b00;
+--bg:light-dark(#ffffff,#0a111e);--alt:light-dark(#f4f1ea,#111a2b);--ink:light-dark(#121a26,#e9edf4);--soft:light-dark(#4a5566,#a7b1c2);--line:light-dark(#e2ddd2,#243149);--card:light-dark(#ffffff,#141f33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:19px;line-height:1.3;font-weight:700}
+p{margin:0 0 1em}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.pri{background:var(--amber);color:#1a1206}
+.sec{border-color:currentColor}
+
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:var(--night);color:#fff;padding:12px max(5vw,16px);border-bottom:1px solid #22304a}
+nav .wrap{display:flex;align-items:center;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1}
+nav .btn{min-height:42px;padding:8px 16px;font-size:15px}
+@media(max-width:900px){nav ul{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#22365a 0%,var(--night) 60%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .lead{color:#c3cddd}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
+.micro{font-size:14px;color:#9fb0c8}
+.visual{position:relative;padding:0 0 150px 0}
+.photo{width:min(100%,420px);margin-left:auto;border-radius:18px;overflow:hidden;aspect-ratio:1;box-shadow:0 30px 60px -20px #000a;border:1px solid #2d3f5e}
+.photo img{width:100%;height:100%;object-fit:cover}
+.report{position:absolute;left:0;bottom:0;width:min(74%,320px);background:#fff;color:#121a26;border-radius:14px;padding:16px 18px;box-shadow:0 24px 50px -12px #000c;font-size:14px}
+.report b{display:block;font-size:15px;margin-bottom:8px}
+.report li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid #eee}
+.report ul{list-style:none;margin:0;padding:0}
+.st{font-weight:700;font-size:13px;padding:1px 8px;border-radius:99px}
+.st.r{background:#fde2e1;color:#a3231b}.st.a{background:#fff0d6;color:#8a4b00}.st.v{background:#ddf3e6;color:#176b3a}
+.report small{display:block;color:#6b7685;font-size:13px;margin-top:8px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.visual{max-width:440px;padding-bottom:0}.photo{width:100%}.report{position:relative;width:auto;margin:-48px 16px 0}}
+.st{white-space:nowrap}
+
+/* pains */
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:16px;overflow:hidden;margin-top:36px}
+.pains div{background:var(--bg);padding:26px}
+.pains p{color:var(--soft);margin:0}
+.pains svg{width:34px;height:34px;margin-bottom:14px;color:var(--amber-ink)}
+:root[data-theme=dark] .pains svg{color:var(--amber)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pains svg{color:var(--amber)}}
+
+/* audit */
+.audit{background:var(--night);color:#fff}
+.audit .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:start}
+.audit .lead{color:#c3cddd}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 28px}
+.checks li{padding-left:30px;position:relative;color:#dde4ee}
+.checks li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--amber);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0a10 10 0 100 20 10 10 0 000-20zm-1.3 14.2L4.6 10l1.4-1.4 2.7 2.7 5.3-5.3 1.4 1.4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0a10 10 0 100 20 10 10 0 000-20zm-1.3 14.2L4.6 10l1.4-1.4 2.7 2.7 5.3-5.3 1.4 1.4z'/%3E%3C/svg%3E") center/contain no-repeat}
+.checks b{color:#fff;display:block}
+.price{background:#fff;color:#121a26;border-radius:18px;padding:30px;box-shadow:0 30px 60px -24px #000b}
+.price .tag{display:inline-block;background:#fff0d6;color:#8a4b00;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:12px}
+.amount{display:flex;align-items:baseline;gap:12px;margin:4px 0 2px}
+.amount strong{font-size:56px;line-height:1;font-weight:800}
+.amount s{font-size:22px;color:#7a8494}
+.price ul{margin:18px 0 22px;padding:0;list-style:none;font-size:15px}
+.price ul li{padding:8px 0;border-top:1px solid #eceae4}
+.price .btn{width:100%}
+.price small{display:block;color:#6b7685;font-size:13px;margin-top:12px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin-top:36px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.svc p{color:var(--soft);flex:1}
+.svc .meta{font-size:14px;font-weight:600;color:var(--amber-ink);margin:0}
+:root[data-theme=dark] .svc .meta{color:var(--amber)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .meta{color:var(--amber)}}
+.svc .hl{border:2px solid var(--amber)}
+
+/* steps */
+.alt{background:var(--alt)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps div{position:relative;padding:0 22px 0 0}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--night);color:var(--amber);font-weight:800;font-size:18px;margin-bottom:18px;position:relative;z-index:1}
+.steps div::after{content:"";position:absolute;top:21px;left:44px;right:0;height:2px;background:var(--line)}
+.steps div:last-child::after{display:none}
+.steps p{color:var(--soft);font-size:15.5px}
+.steps em{font-style:normal;font-weight:700;font-size:14px;color:var(--amber-ink)}
+:root[data-theme=dark] .steps em{color:var(--amber)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps em{color:var(--amber)}}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:26px}.steps div{padding:0 0 0 62px}.steps div::before{position:absolute;left:0;top:0;margin:0}.steps div::after{display:none}}
+
+/* fit + about */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.fit{list-style:none;padding:0;margin:20px 0 0}
+.fit li{padding:16px 0 16px 46px;border-top:1px solid var(--line);position:relative;font-weight:600}
+.fit li span{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.fit li::before{content:"✓";position:absolute;left:0;top:14px;width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:var(--amber);color:#1a1206;font-weight:800}
+.about{display:flex;gap:22px;align-items:flex-start}
+.about img{width:110px;height:110px;border-radius:14px;object-fit:cover;flex:none}
+@media(max-width:480px){.about{flex-direction:column}}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding:0;list-style:none}
+.creds li{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font-weight:700;font-size:17.5px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;font-weight:400;color:var(--soft)}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft);max-width:72ch}
+
+/* final + footer */
+.final{background:var(--amber);color:#1a1206;text-align:center}
+.final p{max-width:56ch;margin:0 auto 26px;font-size:18px}
+.final .pri{background:var(--night);color:#fff}
+.final .sec{color:#1a1206}
+.final .ctas{justify-content:center;margin:0}
+footer{background:var(--night);color:#aab6c8;font-size:14.5px;padding:48px max(5vw,16px) 36px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{color:#fff;font-size:15px;margin-bottom:10px}
+footer ul{list-style:none;padding:0;margin:0;line-height:2}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.legal{max-width:1180px;margin:36px auto 0;padding-top:20px;border-top:1px solid #23314b;font-size:13px;color:#8796ad}
+@media(max-width:720px){footer .wrap{grid-template-columns:1fr}}
+.cupos{margin:18px 0 4px}
+.cbar{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+.cbar i{height:14px;border-radius:4px;background:#e6e3dc}
+.cbar i.t{background:#0d1626}
+.cupos p{font-size:14.5px;color:#4a5566;margin:8px 0 0}
+.cupos b{color:#121a26}
+.hcup{display:inline-block;background:#ffffff14;border:1px solid #ffffff2e;border-radius:99px;padding:6px 14px;font-size:14.5px;font-weight:600;color:#ffd79a;margin:0 0 12px}
+.note{background:#fff6e5;color:#6b3b00;font-size:13.5px;text-align:center;padding:8px 16px}
+</style>
+</head>
+<body>
+
+<div class="note" id="preview-note">Vista previa. Los botones de agenda y pago se conectan a Calendly y PayPal al publicar en kandrevo.com.</div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Kandrevo, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f2a33a"/><path d="M10 8v16M10 16.5 20 8M13.5 13.6 21 24" stroke="#0d1626" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg>
+      Kandrevo
+    </a>
+    <ul>
+      <li><a href="#auditoria">Auditoría</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#metodo">Cómo trabajo</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+    <a class="btn pri" href="#agenda">Agenda 20 min gratis</a>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Antes de gastar otro dólar en Amazon, descubre dónde se te escapa el margen.</h1>
+      <p class="lead">Gestiono cuentas de Amazon México, España y Estados Unidos para marcas de habla hispana: diagnóstico, listings, publicidad y cumplimiento. En español, con mirada de dueño y formación de abogado.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#agenda">Agenda una llamada gratis de 20 min</a>
+        <a class="btn sec" href="#auditoria">Auditoría por US$45</a>
+      </div>
+      <p class="hcup" id="hcup">Auditorías de diciembre: quedan 8 de 10 cupos a US$45</p>
+      <p class="micro">Sin compromiso · Te atiendo yo, no un equipo de ventas · No necesito tus contraseñas</p>
+    </div>
+    <div class="visual">
+      <div class="photo"><img src="martin.jpg" alt="Martín Vásquez, fundador de Kandrevo" width="640" height="640"></div>
+      <div class="report" aria-label="Ejemplo de resumen de auditoría">
+        <b>Resumen de auditoría</b>
+        <ul>
+          <li>Salud de la cuenta <span class="st v">En orden</span></li>
+          <li>Listing principal <span class="st a">Mejorable</span></li>
+          <li>Campañas de Ads <span class="st r">Gasto sin retorno</span></li>
+          <li>Inventario FBA <span class="st a">Riesgo de quiebre</span></li>
+        </ul>
+        <small>Ejemplo ilustrativo, no corresponde a un cliente.</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Lo que suele estar pasando en la cuenta</h2>
+    <p class="lead">Vender en Amazon México, España o Estados Unidos tiene capas que no se ven desde fuera. Estas son las que más dinero cuestan.</p>
+    <div class="pains">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+        <h3>La publicidad sube y las ventas no</h3>
+        <p>El ACOS crece mes a mes, hay palabras clave que gastan sin vender y nadie sabe bien qué apagar.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>
+        <h3>Visitas que no compran</h3>
+        <p>El producto aparece, pero el título, las imágenes o los bullets no convencen al comprador de ese mercado.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>
+        <h3>Alertas, bloqueos y suspensiones</h3>
+        <p>Un ASIN bloqueado o un aviso de política puede frenar las ventas de un día para otro si no se responde bien.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <h3>Entrar a un mercado nuevo a ciegas</h3>
+        <p>Impuestos, aranceles, marca registrada y reglas de categoría cambian entre México, España y Estados Unidos. Conviene resolverlos antes de enviar inventario.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band audit" id="auditoria">
+  <div class="wrap">
+    <div>
+      <h2>Auditoría de cuenta: el punto de partida</h2>
+      <p class="lead">Reviso tu cuenta de punta a punta y te entrego un informe escrito con los hallazgos ordenados por impacto. Sabrás qué arreglar primero, aunque después lo ejecutes tú o tu equipo.</p>
+      <ul class="checks">
+        <li><b>Salud de la cuenta</b>Métricas de desempeño, avisos y riesgos de política.</li>
+        <li><b>Listings</b>Título, bullets, imágenes, A+ y palabras clave de backend.</li>
+        <li><b>Amazon Ads</b>Estructura de campañas, términos que gastan sin vender y pujas.</li>
+        <li><b>Inventario</b>Cobertura de stock, quiebres y costos de almacenamiento.</li>
+        <li><b>Precio y competencia</b>Cómo te comparas con los cinco primeros de tu categoría.</li>
+        <li><b>Cumplimiento</b>Marca, categoría restringida y documentos que Amazon puede pedir.</li>
+      </ul>
+    </div>
+    <div class="price">
+      <span class="tag" id="tag">Cupos de diciembre</span>
+      <div class="amount"><strong id="precio">US$45</strong><s id="tachado">US$78</s></div>
+      <div class="cupos" aria-live="polite">
+        <div class="cbar" id="cbar" role="img" aria-label="Cupos tomados este mes"></div>
+        <p id="ctxt"><b>2 de 10</b> cupos tomados este mes · quedan 8 a US$45</p>
+      </div>
+      <p style="color:#4a5566;margin:0">Pago único con tarjeta o PayPal al reservar.</p>
+      <ul>
+        <li>Informe escrito en PDF, en español</li>
+        <li>Entrega en 5 días hábiles</li>
+        <li>Acceso de solo lectura, sin contraseñas</li>
+        <li>No incluye ejecución de los cambios</li>
+      </ul>
+      <a class="btn pri" href="#agenda">Reservar mi auditoría</a>
+      <small>Las primeras 10 auditorías de cada mes cuestan US$45. Completados esos cupos, el valor es US$78. Los cupos se renuevan el día 1.</small>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="wrap">
+    <h2>Servicios</h2>
+    <p class="lead">Partimos por la auditoría. Con ella a la vista te propongo solo lo que tu cuenta necesita, con precio cerrado.</p>
+    <div class="svc">
+      <article class="hl"><h3>Auditoría de cuenta</h3><p>Diagnóstico completo con prioridades. Ideal para saber dónde estás antes de invertir más.</p><p class="meta">US$45 · pago único</p></article>
+      <article><h3>Bloqueos e incidencias</h3><p>Casos con soporte de Amazon, ASIN bloqueados, avisos de política y apelaciones, redactados con rigor.</p><p class="meta">Por caso · se cotiza tras revisar</p></article>
+      <article><h3>Optimización de listings</h3><p>Título, bullets, descripción, backend y guion para imágenes y A+, pensados para el comprador de cada mercado.</p><p class="meta">Por ASIN · precio cerrado</p></article>
+      <article><h3>Gestión de Amazon Ads</h3><p>Creo y optimizo tus campañas, ajusto pujas y presupuesto, y te reporto ACOS, TACOS y ROAS cada mes.</p><p class="meta">Mensual · aparte del gasto en publicidad</p></article>
+      <article><h3>Gestión mensual de la cuenta</h3><p>Listings, publicidad, inventario y reporte continuo. Yo llevo la cuenta y tú te enfocas en el producto.</p><p class="meta">Mensual · según número de ASIN</p></article>
+      <article><h3>Asesoría estratégica</h3><p>Sesiones para revisar resultados, decidir próximos pasos o preparar tu entrada a Amazon México, España o Estados Unidos.</p><p class="meta">Por sesión</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="metodo">
+  <div class="wrap">
+    <h2>Cómo trabajo</h2>
+    <p class="lead">Primero entiendo tu cuenta, después propongo. Nunca al revés.</p>
+    <div class="steps">
+      <div><h3>Llamada de 20 minutos</h3><p>Me cuentas tu marca y lo que te preocupa. Si no puedo ayudarte, te lo digo ahí mismo.</p><em>Gratis</em></div>
+      <div><h3>Auditoría</h3><p>Reviso la cuenta con acceso de solo lectura y te entrego el informe con prioridades.</p><em>5 días hábiles</em></div>
+      <div><h3>Plan de trabajo</h3><p>Revisamos juntos el informe y te propongo un plan con alcance y precio cerrados.</p><em>Sin compromiso</em></div>
+      <div><h3>Ejecución</h3><p>Implemento lo acordado, como proyecto puntual o llevando la cuenta mes a mes.</p><em>Reporte mensual</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sobre-mi">
+  <div class="wrap two">
+    <div>
+      <h2>Con quién trabajo</h2>
+      <p class="lead">Trabajo con pocas cuentas a la vez para poder mirarlas en serio. Tu marca calza si cumple al menos una de estas condiciones:</p>
+      <ul class="fit">
+        <li>Ya vende en Amazon México, España o Estados Unidos<span>O tiene ventas en otro canal y quiere entrar con orden.</span></li>
+        <li>Tiene su marca registrada<span>O está en proceso de registrarla.</span></li>
+        <li>Tiene presupuesto mensual para publicidad<span>Amazon premia a quien invierte con método.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Sobre mí</h2>
+      <div class="about">
+        <img src="martin.jpg" alt="" width="110" height="110">
+        <div>
+          <p><strong>Soy Martín Vásquez Cordero</strong>, fundador de Kandrevo. Soy abogado y vengo del comercio electrónico con publicidad pagada, así que miro tu cuenta como la miraría un dueño: margen primero, volumen después.</p>
+          <p>Ser abogado me da una ventaja concreta en lo que más asusta de Amazon: políticas, bloqueos, marcas y la parte tributaria de vender en otro país.</p>
+          <ul class="creds">
+            <li>Amazon Ads Foundations Certification</li>
+            <li>Amazon Sponsored Ads Certification</li>
+            <li>Abogado</li>
+            <li>Español e inglés</li>
+            <li>Santiago de Chile</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Qué pasa en la llamada de 20 minutos?</summary><p>Me cuentas cómo vendes hoy, qué te preocupa y qué esperas de Amazon. Te digo con franqueza si puedo ayudarte y cuál sería el primer paso. No hay presentación de ventas ni compromiso.</p></details>
+    <details><summary>¿Necesitas mis contraseñas?</summary><p>No. Para la auditoría me invitas como usuario desde Seller Central, con permisos de solo lectura. Puedes quitarme el acceso cuando quieras.</p></details>
+    <details><summary>¿Garantizas resultados?</summary><p>No. Nadie puede garantizar ventas ni la respuesta de Amazon a una apelación. Lo que sí garantizo es un diagnóstico serio, un plan claro y reportes honestos.</p></details>
+    <details><summary>¿Cómo pago y en qué moneda?</summary><p>La auditoría se paga al reservar, en dólares, con tarjeta o PayPal. Tu banco hace la conversión según sus propias condiciones. Los servicios mensuales se facturan cada mes.</p></details>
+    <details><summary>¿Trabajas con marcas que todavía no venden en Amazon?</summary><p>Sí, si ya venden en otro canal y quieren entrar a Amazon México, España o Estados Unidos. En ese caso la auditoría revisa si el producto, la marca y los números están listos para dar el paso.</p></details>
+    <details><summary>¿Usas inteligencia artificial?</summary><p>Sí, como apoyo para analizar datos: reportes de campañas, términos de búsqueda, reseñas y competencia. El criterio, las decisiones y cada cambio en tu cuenta los revisa y ejecuta una persona, yo, nunca un sistema automático. Tus datos se usan solo para tu proyecto y con herramientas que no los ocupan para entrenar modelos.</p><p>Hay además una razón de fondo: Amazon es muy sensible a la automatización. Si detecta patrones repetitivos de bots operando una cuenta, puede bloquearla o suspenderla. Por eso no conecto bots a tu cuenta y trabajo solo con los accesos y herramientas oficiales que Amazon entrega a los vendedores.</p></details>
+    <details><summary>¿En qué marketplaces trabajas?</summary><p>Amazon México, Amazon España y Amazon Estados Unidos. Puedo llevar una sola cuenta o coordinar la expansión de un mercado a otro.</p></details>
+    <details><summary>¿Eres partner oficial de Amazon?</summary><p>No. Kandrevo es un proveedor de servicios independiente, sin afiliación con Amazon. Trabajo con las herramientas y permisos que Amazon pone a disposición de los vendedores.</p></details>
+  </div>
+</section>
+
+<section class="band final" id="agenda">
+  <div class="wrap">
+    <h2>Conversemos 20 minutos sobre tu cuenta</h2>
+    <p>Elige la hora que te acomode. Si prefieres ir directo al diagnóstico, reserva la auditoría.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#agenda" id="cta-call">Agendar llamada gratis</a>
+      <a class="btn sec" href="#agenda" id="cta-audit">Reservar auditoría por US$45</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#inicio" style="color:#fff">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f2a33a"/><path d="M10 8v16M10 16.5 20 8M13.5 13.6 21 24" stroke="#0d1626" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg>
+        Kandrevo
+      </a>
+      <p style="margin-top:12px;max-width:40ch">Gestión de cuentas Amazon México, España y Estados Unidos para marcas de habla hispana.</p>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li><a href="mailto:martin@kandrevo.com">martin@kandrevo.com</a></li>
+        <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+        <li>Santiago, Chile</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Legal</h3>
+      <ul>
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="terminos.html">Términos del servicio</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="legal">© 2026 Kandrevo SpA. Kandrevo es un proveedor de servicios independiente y no está afiliado, patrocinado ni respaldado por Amazon. Amazon y los logos relacionados son marcas de Amazon.com, Inc. o sus filiales.</p>
+</footer>
+
+<script>
+{
+  // Cupos mensuales: se leen de cupos.json; si no carga, se usan estos valores.
+  const base={total:10,precio:45,precio_regular:78,tomadas_por_defecto:2,meses:{}};
+  const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const hoy=new Date();
+  const clave=hoy.getFullYear()+'-'+String(hoy.getMonth()+1).padStart(2,'0');
+  const nombre=meses[hoy.getMonth()];
+  const $=id=>document.getElementById(id);
+  const pintar=c=>{
+    const total=Math.max(1,Number(c.total)||10);
+    const raw=c.meses&&c.meses[clave]!=null?c.meses[clave]:c.tomadas_por_defecto;
+    const t=Math.min(total,Math.max(0,Math.round(Number(raw)||0)));
+    const q=total-t, p=Number(c.precio)||45, r=Number(c.precio_regular)||78;
+    $('cbar').innerHTML=Array.from({length:total},(_,i)=>'<i class="'+(i<t?'t':'')+'"></i>').join('');
+    $('cbar').setAttribute('aria-label',t+' de '+total+' cupos tomados en '+nombre);
+    $('tag').textContent='Cupos de '+nombre;
+    if(q>0){
+      $('precio').textContent='US$'+p; $('tachado').textContent='US$'+r; $('tachado').hidden=false;
+      $('ctxt').innerHTML='<b>'+t+' de '+total+'</b> cupos tomados este mes · '+(q===1?'queda 1':'quedan '+q)+' a US$'+p;
+      $('hcup').textContent='Auditorías de '+nombre+': '+(q===1?'queda 1':'quedan '+q)+' de '+total+' cupos a US$'+p;
+    }else{
+      $('precio').textContent='US$'+r; $('tachado').hidden=true;
+      $('ctxt').innerHTML='<b>Cupos de '+nombre+' completos.</b> Valor regular hasta el día 1.';
+      $('hcup').textContent='Cupos de '+nombre+' completos · auditoría a US$'+r;
+    }
+  };
+  pintar(base);
+  fetch('cupos.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(c)pintar({...base,...c})}).catch(()=>{});
+}
+</script>
+</body>
+</html>

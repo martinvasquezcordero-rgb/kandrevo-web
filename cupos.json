@@ -1,0 +1,9 @@
+{
+  "total": 10,
+  "precio": 45,
+  "precio_regular": 78,
+  "tomadas_por_defecto": 2,
+  "meses": {
+    "2026-12": 2
+  }
+}
