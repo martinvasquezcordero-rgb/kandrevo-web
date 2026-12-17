@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /marca/logo-full.html
+
+Sitemap: https://kandrevo.com/sitemap.xml
