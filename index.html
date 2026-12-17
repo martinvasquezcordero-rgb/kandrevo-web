@@ -33,7 +33,7 @@ p{margin:0 0 1em}
 .band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
 .lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 .pri{background:var(--amber);color:#1a1206}
@@ -158,6 +158,32 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 .cupos p{font-size:14.5px;color:#4a5566;margin:8px 0 0}
 .cupos b{color:#121a26}
 .hcup{display:inline-block;background:#ffffff14;border:1px solid #ffffff2e;border-radius:99px;padding:6px 14px;font-size:14.5px;font-weight:600;color:#ffd79a;margin:0 0 12px}
+/* mobile */
+@media(max-width:900px){.audit .wrap{grid-template-columns:1fr}.price{max-width:520px}}
+@media(max-width:600px){
+body{font-size:16px}
+.band{padding:44px 18px}
+nav{padding:10px 16px}nav .wrap{gap:12px}
+.logo{font-size:19px}.logo svg{width:28px;height:28px}
+nav .btn{min-height:40px;padding:8px 12px;font-size:14px;white-space:nowrap}
+h1{font-size:clamp(30px,8.4vw,36px);line-height:1.12}
+h2{font-size:clamp(26px,7.2vw,32px);line-height:1.15}
+.ctas{flex-direction:column;align-items:stretch}.ctas .btn{width:100%}
+.hcup{font-size:14px}
+.visual{max-width:none}.report{margin:-40px 10px 0}
+.pains div{padding:22px 20px}
+.checks{gap:14px}
+.price{padding:24px 20px;border-radius:16px}
+.amount{flex-wrap:wrap;gap:4px 12px}.amount strong{font-size:46px}.amount s{font-size:20px}
+.svc article{padding:22px 20px}
+.steps div{padding-left:58px}
+.fit li{padding-left:44px}
+summary{font-size:16.5px;padding-right:36px}
+.final p{font-size:17px}
+footer{padding:40px 18px 28px}
+}
+@media(max-width:360px){nav .btn{padding:8px 10px;font-size:13px}.logo{font-size:17px}}
+
 .note{background:#fff6e5;color:#6b3b00;font-size:13.5px;text-align:center;padding:8px 16px}
 </style>
 </head>
